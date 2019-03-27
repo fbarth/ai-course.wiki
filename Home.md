@@ -10,3 +10,5 @@ Com o objetivo de não interferir no master do projeto, sugiro que cada aluno da
 2. `git checkout <feature_branch>` para mudar o branch local.
 
 Sugiro que o <feature_branch> seja algo relacionado ao nome do aluno.
+
+Outra forma para criar e mudar para um branch local é executando `git checkout -b [name_of_your_new_branch]`
